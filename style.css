@@ -1,0 +1,96 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b, #312e81);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    overflow: hidden;
+} 
+  
+  
+  #main_container{
+    /* border: 2px solid red; */
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+
+    padding: 40px;
+    width: 350px;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    
+}
+  
+#main_container:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    border-color: hsla(185, 76%, 42%, 0.5);
+}
+
+
+#main_head{
+    text-align: center;
+    margin-left:30px;
+   font-size: 32px;
+    font-weight: 700;
+    color:orange;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+
+#display {
+    font-size: 90px;
+    font-weight: bold;
+    color: #2563eb;
+    display: block;
+    text-align: center;
+    margin: 20px 0;
+}
+
+ #Decre {
+    padding: 10px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: #dc2626;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 30px;
+}
+
+#Incre {
+    padding: 10px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: #16a34a;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#Reset {
+    padding: 10px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: #64748b;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px;
+    transition: background-color 0.3s ease;
+}
